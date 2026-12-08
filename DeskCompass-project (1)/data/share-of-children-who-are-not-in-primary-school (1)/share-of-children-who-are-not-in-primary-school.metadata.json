@@ -1,0 +1,35 @@
+{
+  "chart": {
+    "title": "Share of children who are not in primary school",
+    "subtitle": "Children of primary school age (typically 6–11 years) not enrolled in primary education, expressed as a percentage of the total population of children in that age group.",
+    "citation": "UNESCO Institute for Statistics (2026)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/children-not-in-school?v=1&csvType=full&useColumnShortNames=false&metric_type=rate&level=primary&sex=both",
+    "selection": [
+      "Egypt",
+      "Niger",
+      "United Kingdom",
+      "Peru"
+    ]
+  },
+  "columns": {
+    "Out-of-school rate for children of primary school age": {
+      "titleShort": "Out-of-school rate for children of primary school age",
+      "titleLong": "Out-of-school rate for children of primary school age",
+      "descriptionShort": "Children of primary school age (typically 6–11 years) not enrolled in any level of education, expressed as a percentage of all children in that age group.",
+      "descriptionKey": "- Many children and adolescents around the world are not in school, even though they are old enough to be. This indicator shows how many are missing out on education at each stage of the system.\n- It measures the share of individuals in the official age range for a given level of education who are not enrolled at that level of education.\n- These children or adolescents may have never entered school, may have dropped out, or may be starting later than expected.\n- A share of 10% for children out of primary school means that 90% of all 6- to 11-year-olds are enrolled in primary education.\n- High out-of-school rates signal barriers to access — such as poverty, gender inequality, location, or limited availability of schools — and highlight where more targeted support is needed.\n- The data comes from administrative school enrollment records and household surveys, which provide age-specific insights when compared to population estimates.\n- As with all education data, results should be interpreted carefully. Differences in how enrollment is defined, inconsistencies in age reporting, and timing of data collection (such as during holidays or late in the school year) can affect accuracy.",
+      "shortUnit": "%",
+      "unit": "%",
+      "timespan": "1970-2025",
+      "type": "Numeric",
+      "owidVariableId": 1271677,
+      "shortName": "out_of_school_rate_for_children_of_primary_school_age__both_sexes__pct__rofst_1_cp",
+      "lastUpdated": "2026-05-12",
+      "nextUpdate": "2027-05-12",
+      "citationShort": "UNESCO Institute for Statistics (2026) – with minor processing by Our World in Data",
+      "citationLong": "UNESCO Institute for Statistics (2026) – with minor processing by Our World in Data. “Out-of-school rate for children of primary school age” [dataset]. UNESCO Institute for Statistics, “UNESCO Institute for Statistics (UIS) – Education” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1271677.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-11-29",
+  "activeFilters": {}
+}
